@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شاهنامه‌خوانی به روایت حسین جنت‌مکان</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu&display=swap');
+:root{--ink:#123b3b;--teal:#073b3d;--gold:#d9a24a;--red:#7b251d;--paper:#f8e8c9;--cream:#fff4df;--muted:#6d6252}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:#102e32}
+.site{max-width:1440px;margin:auto;background:var(--paper);overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 4%;background:var(--teal);color:#fff;border-bottom:2px solid var(--gold)}
+.logo{font-weight:800;font-size:1.05rem;color:#f6d79a;white-space:nowrap}
+nav{display:flex;gap:25px;align-items:center;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:.92rem}nav a:hover{color:#f6d79a}
+.search{border:1px solid #b78a43;border-radius:30px;padding:8px 14px;background:#082f32;color:#fff;width:180px}
+.hero{min-height:450px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:55px 20px;background:linear-gradient(90deg,rgba(8,40,43,.42),rgba(8,40,43,.12)),url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,45,46,.42),transparent 55%);pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:850px;color:#fff8e6;text-shadow:0 3px 12px #291b10}
+.kicker{letter-spacing:.08em;color:#f2ca7e;font-weight:600}
+h1{font-size:clamp(2.2rem,6vw,5rem);line-height:1.2;margin:15px 0;color:#f9e6bb;font-weight:800}
+.hero h2{font-size:clamp(1.15rem,3vw,2rem);margin:0 0 25px;color:#fff}
+.subtitle{display:inline-block;background:rgba(5,51,53,.88);border:1px solid var(--gold);padding:12px 25px;border-radius:5px;font-size:1rem}
+.btn{display:inline-block;background:var(--gold);color:#172f30;padding:12px 24px;border-radius:5px;text-decoration:none;font-weight:700;border:1px solid #ffe2a1;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+main{padding:42px 5% 55px;background:radial-gradient(ellipse at top,#fff2d9,var(--paper) 75%)}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;gap:25px;margin-bottom:38px}
+.panel{background:var(--teal);color:#f9e9c9;border:2px solid var(--gold);padding:25px;border-radius:12px;box-shadow:0 10px 24px #4d36201c}
+.panel h3{margin-top:0;color:#f3c875;font-size:1.3rem}
+.panel p{line-height:2;margin:0}
+.section-title{text-align:center;margin:15px 0 28px;font-size:2rem;color:var(--red)}
+.section-title:before,.section-title:after{content:"✦";color:var(--gold);padding:0 18px;font-size:1.2rem}
+.audio-list{display:grid;gap:15px}
+.audio-card{background:var(--cream);border:1px solid #d5b786;border-radius:14px;padding:18px 22px;display:grid;grid-template-columns:minmax(200px,1fr) minmax(220px,1.3fr) auto;align-items:center;gap:20px;box-shadow:0 4px 10px #4d362012}
+.session h3{margin:0 0 5px;color:var(--red);font-size:1.05rem}.session small{color:var(--muted)}
+audio{width:100%;height:42px}
+.rating{text-align:center;min-width:145px}.stars{display:flex;justify-content:center;gap:4px;direction:ltr}
+.star{font-size:1.7rem;color:#b9a98c;cursor:pointer;background:none;border:0;padding:0;line-height:1}.star.active,.star:hover{color:#e5a02c}
+.rating-text{font-size:.78rem;color:var(--muted);margin-top:5px}
+.notice{font-size:.8rem;color:var(--muted);text-align:center;margin-top:12px}
+.about{margin-top:45px;padding:28px;text-align:center;border-top:1px solid #c9a975;border-bottom:1px solid #c9a975}
+.about h2{color:var(--red)}.about p{max-width:800px;margin:auto;line-height:2}
+footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-size:1.05rem;border-top:3px solid var(--gold)}
+@media(max-width:850px){header{flex-wrap:wrap;justify-content:center}nav{justify-content:center;gap:15px}.search{width:100%;max-width:300px}.intro{grid-template-columns:1fr}.audio-card{grid-template-columns:1fr;gap:12px}.rating{display:flex;align-items:center;justify-content:center;gap:12px}.rating-text{margin:0}.hero{min-height:380px}}
+@media(max-width:480px){main{padding:30px 4%}.hero{min-height:330px}.subtitle{font-size:.85rem;padding:10px 14px}.audio-card{padding:16px}.section-title{font-size:1.5rem}.section-title:before,.section-title:after{padding:0 5px}}
+</style>
+</head>
+<body>
+<div class="site">
+<header>
+<div class="logo">✦ دفتر شاهنامه‌خوانی ✦</div>
+<nav aria-label="ناوبری اصلی">
+<a href="#home">خانه</a><a href="#sessions">جلسات و فایل‌ها</a><a href="#about">درباره برنامه</a><a href="#research">رویکرد پژوهشی</a>
+</nav>
+<input class="search" id="search" type="search" placeholder="جست‌وجو در جلسات..." aria-label="جست‌وجو در جلسات">
+</header>
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="kicker">روایت حماسه، خرد و فرهنگ ایرانی</div>
+<h1>شاهنامه‌خوانی</h1>
+<h2>به روایت حسین جنت‌مکان</h2>
+<div class="subtitle">بر اساس شاهنامه ویرایش دکتر خالقی مطلق با رویکرد پژوهشی</div>
+<p style="margin-top:28px"><a class="btn" href="#sessions">شنیدن جلسه‌ها</a></p>
+</div>
+</section>
+<main>
+<section class="intro">
+<div class="panel" id="research"><h3>خواندن شاهنامه، فراتر از روایت</h3><p>در این مجموعه، شاهنامه فردوسی را با تکیه بر متنِ ویرایش دکتر خالقی مطلق و نگاهی پژوهشی می‌خوانیم؛ از جهان اسطوره و حماسه تا زبان، روایت، شخصیت‌ها و لایه‌های فرهنگی این اثر ماندگار.</p></div>
+<div class="panel"><h3>گنجینه‌ای برای شنیدن و اندیشیدن</h3><p>جلسه‌ها را به ترتیب دنبال کنید، بخش‌های دلخواه را دوباره بشنوید و به هر فایل شنیداری امتیاز بدهید. این صفحه برای دوستداران شعر، ادب فارسی و شاهنامه طراحی شده است.</p></div>
+</section>
+<section id="sessions">
+<h2 class="section-title">فایل‌های شنیداری</h2>
+<div class="audio-list" id="audioList">
+<!-- برای اتصال فایل واقعی، مقدار src در تگ audio را با نشانی فایل خود جایگزین کنید. -->
+<article class="audio-card" data-title="جلسه اول آغاز شاهنامه و داستان رستم">
+<div class="session"><h3>جلسه اول: آغاز شاهنامه و داستان رستم</h3><small>درآمدی بر متن و جهان حماسی شاهنامه</small></div>
+<audio controls preload="none"><source src="" type="audio/mpeg">مرورگر شما از پخش صوت پشتیبانی نمی‌کند.</audio>
+<div class="rating" data-session="1"><div class="stars" aria-label="امتیاز از پنج"><button class="star" data-value="1" aria-label="یک ستاره">★</button><button class="star" data-value="2" aria-label="دو ستاره">★</button><button class="star" data-value="3" aria-label="سه ستاره">★</button><button class="star" data-value="4" aria-label="چهار ستاره">★</button><button class="star" data-value="5" aria-label="پنج ستاره">★</button></div><div class="rating-text">امتیاز شما: ثبت نشده</div></div>
+</article>
+<article class="audio-card" data-title="جلسه دوم رستم و سهراب">
+<div class="session"><h3>جلسه دوم: رستم و سهراب</h3><small>تراژدی شناخت، سرنوشت و پهلوانی</small></div>
+<audio controls preload="none"><source src="" type="audio/mpeg">مرورگر شما از پخش صوت پشتیبانی نمی‌کند.</audio>
+<div class="rating" data-session="2"><div class="stars"><button class="star" data-value="1" aria-label="یک ستاره">★</button><button class="star" data-value="2" aria-label="دو ستاره">★</button><button class="star" data-value="3" aria-label="سه ستاره">★</button><button class="star" data-value="4" aria-label="چهار ستاره">★</button><button class="star" data-value="5" aria-label="پنج ستاره">★</button></div><div class="rating-text">امتیاز شما: ثبت نشده</div></div>
+</article>
+<article class="audio-card" data-title="جلسه سوم داستان سیاوش">
+<div class="session"><h3>جلسه سوم: داستان سیاوش</h3><small>پاکی، آزمون و تباهی در روایت حماسی</small></div>
+<audio controls preload="none"><source src="" type="audio/mpeg">مرورگر شما از پخش صوت پشتیبانی نمی‌کند.</audio>
+<div class="rating" data-session="3"><div class="stars"><button class="star" data-value="1" aria-label="یک ستاره">★</button><button class="star" data-value="2" aria-label="دو ستاره">★</button><button class="star" data-value="3" aria-label="سه ستاره">★</button><button class="star" data-value="4" aria-label="چهار ستاره">★</button><button class="star" data-value="5" aria-label="پنج ستاره">★</button></div><div class="rating-text">امتیاز شما: ثبت نشده</div></div>
+</article>
+<article class="audio-card" data-title="جلسه چهارم نبرد کیکاووس">
+<div class="session"><h3>جلسه چهارم: کیکاووس و جهان پهلوانی</h3><small>خوانش متن و بررسی زمینه‌های روایی</small></div>
+<audio controls preload="none"><source src="" type="audio/mpeg">مرورگر شما از پخش صوت پشتیبانی نمی‌کند.</audio>
+<div class="rating" data-session="4"><div class="stars"><button class="star" data-value="1" aria-label="یک ستاره">★</button><button class="star" data-value="2" aria-label="دو ستاره">★</button><button class="star" data-value="3" aria-label="سه ستاره">★</button><button class="star" data-value="4" aria-label="چهار ستاره">★</button><button class="star" data-value="5" aria-label="پنج ستاره">★</button></div><div class="rating-text">امتیاز شما: ثبت نشده</div></div>
+</article>
+</div>
+<p class="notice">فایل‌های صوتی نمونه‌اند؛ برای پخش، فایل‌های واقعی را در کد صفحه به هر جلسه متصل کنید. امتیازها در همین مرورگر ذخیره می‌شوند.</p>
+</section>
+<section class="about" id="about"><h2>درباره شاهنامه‌خوانی</h2><p>شاهنامه تنها روایت پادشاهان و پهلوانان نیست؛ آیینه‌ای از زبان، اندیشه، اسطوره و حافظه فرهنگی ماست. این مجموعه می‌کوشد با خواندن دقیق متن و گفت‌وگویی پژوهش‌محور، راهی برای شنیدن دوباره این اثر بزرگ فراهم کند.</p></section>
+</main>
+<footer>بشنویم، بیاموزیم، به یاد بسپاریم <span style="color:#fff">✦</span></footer>
+</div>
+<script>
+document.querySelectorAll('.rating').forEach(box=>{
+ const id=box.dataset.session, stars=[...box.querySelectorAll('.star')], label=box.querySelector('.rating-text');
+ let current=Number(localStorage.getItem('shahnameh-rating-'+id)||0);
+ function paint(n){stars.forEach(s=>s.classList.toggle('active',Number(s.dataset.value)<=n));label.textContent=n?'امتیاز شما: '+n+' از ۵':'امتیاز شما: ثبت نشده';}
+ paint(current);
+ stars.forEach(s=>s.addEventListener('click',()=>{current=Number(s.dataset.value);localStorage.setItem('shahnameh-rating-'+id,current);paint(current)}));
+});
+document.querySelectorAll('audio').forEach(player=>player.addEventListener('play',()=>{document.querySelectorAll('audio').forEach(other=>{if(other!==player)other.pause()})}));
+document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim();document.querySelectorAll('.audio-card').forEach(card=>card.hidden=!card.dataset.title.includes(q))});
+</script>
+</body>
+</html>

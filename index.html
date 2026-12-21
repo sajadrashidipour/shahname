@@ -9,11 +9,11 @@
 :root{--ink:#123b3b;--teal:#073b3d;--gold:#d9a24a;--red:#7b251d;--paper:#f8e8c9;--cream:#fff4df;--muted:#6d6252}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:#102e32}
 .site{max-width:1440px;margin:auto;background:var(--paper);overflow:hidden}
-header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 4%;background:var(--teal);color:#fff;border-bottom:2px solid var(--gold)}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 3%;background:var(--teal);color:#fff;border-bottom:2px solid var(--gold)}
 .logo{font-weight:800;font-size:1.05rem;color:#f6d79a;white-space:nowrap}
-nav{display:flex;gap:25px;align-items:center;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:.92rem}nav a:hover{color:#f6d79a}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:.82rem}nav a:hover{color:#f6d79a}
 .search{border:1px solid #b78a43;border-radius:30px;padding:8px 14px;background:#082f32;color:#fff;width:180px}
-.hero{min-height:450px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:55px 20px;background:linear-gradient(90deg,rgba(8,40,43,.42),rgba(8,40,43,.12)),url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero{min-height:360px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:0;background:url('shahnameh-hero.png') center/cover no-repeat}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,45,46,.42),transparent 55%);pointer-events:none}
 .hero-content{position:relative;z-index:1;max-width:850px;color:#fff8e6;text-shadow:0 3px 12px #291b10}
 .kicker{letter-spacing:.08em;color:#f2ca7e;font-weight:600}
@@ -49,24 +49,17 @@ footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-
 <header>
 <div class="logo">✦ دفتر شاهنامه‌خوانی ✦</div>
 <nav aria-label="ناوبری اصلی">
-<a href="#home">خانه</a><a href="#sessions">جلسات و فایل‌ها</a><a href="#about">درباره برنامه</a><a href="#research">رویکرد پژوهشی</a>
+<a href="#home">خانه</a><a href="#sessions">جلسات و فایل‌ها</a><a href="#research">رویکرد پژوهشی</a><a href="#about">درباره برنامه</a>
 </nav>
 <input class="search" id="search" type="search" placeholder="جست‌وجو در جلسات..." aria-label="جست‌وجو در جلسات">
 </header>
 <section class="hero" id="home">
-<div class="hero-content">
-<div class="kicker">روایت حماسه، خرد و فرهنگ ایرانی</div>
-<h1>شاهنامه‌خوانی</h1>
-<h2>به روایت حسین جنت‌مکان</h2>
-<div class="subtitle">بر اساس شاهنامه ویرایش دکتر خالقی مطلق با رویکرد پژوهشی</div>
-<p style="margin-top:28px"><a class="btn" href="#sessions">شنیدن جلسه‌ها</a></p>
+<div class="hero-content" style="text-shadow:none">
+<a class="btn" href="#sessions">شنیدن جلسه‌ها</a>
 </div>
 </section>
 <main>
-<section class="intro">
-<div class="panel" id="research"><h3>خواندن شاهنامه، فراتر از روایت</h3><p>در این مجموعه، شاهنامه فردوسی را با تکیه بر متنِ ویرایش دکتر خالقی مطلق و نگاهی پژوهشی می‌خوانیم؛ از جهان اسطوره و حماسه تا زبان، روایت، شخصیت‌ها و لایه‌های فرهنگی این اثر ماندگار.</p></div>
-<div class="panel"><h3>گنجینه‌ای برای شنیدن و اندیشیدن</h3><p>جلسه‌ها را به ترتیب دنبال کنید، بخش‌های دلخواه را دوباره بشنوید و به هر فایل شنیداری امتیاز بدهید. این صفحه برای دوستداران شعر، ادب فارسی و شاهنامه طراحی شده است.</p></div>
-</section>
+
 <section id="sessions">
 <h2 class="section-title">فایل‌های شنیداری</h2>
 <div class="audio-list" id="audioList">
@@ -93,7 +86,10 @@ footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-
 </article>
 </div>
 <p class="notice">فایل‌های صوتی نمونه‌اند؛ برای پخش، فایل‌های واقعی را در کد صفحه به هر جلسه متصل کنید. امتیازها در همین مرورگر ذخیره می‌شوند.</p>
-</section>
+</section>\n<section class="intro">
+<div class="panel" id="research"><h3>خواندن شاهنامه، فراتر از روایت</h3><p>در این مجموعه، شاهنامه فردوسی را با تکیه بر متنِ ویرایش دکتر خالقی مطلق و نگاهی پژوهشی می‌خوانیم؛ از جهان اسطوره و حماسه تا زبان، روایت، شخصیت‌ها و لایه‌های فرهنگی این اثر ماندگار.</p></div>
+<div class="panel"><h3>گنجینه‌ای برای شنیدن و اندیشیدن</h3><p>جلسه‌ها را به ترتیب دنبال کنید، بخش‌های دلخواه را دوباره بشنوید و به هر فایل شنیداری امتیاز بدهید. این صفحه برای دوستداران شعر، ادب فارسی و شاهنامه طراحی شده است.</p></div>
+</section>\n
 <section class="about" id="about"><h2>درباره شاهنامه‌خوانی</h2><p>شاهنامه تنها روایت پادشاهان و پهلوانان نیست؛ آیینه‌ای از زبان، اندیشه، اسطوره و حافظه فرهنگی ماست. این مجموعه می‌کوشد با خواندن دقیق متن و گفت‌وگویی پژوهش‌محور، راهی برای شنیدن دوباره این اثر بزرگ فراهم کند.</p></section>
 </main>
 <footer>بشنویم، بیاموزیم، به یاد بسپاریم <span style="color:#fff">✦</span></footer>

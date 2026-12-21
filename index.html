@@ -41,7 +41,6 @@ audio{width:100%;height:42px}
 .about h2{color:var(--red)}.about p{max-width:800px;margin:auto;line-height:2}
 footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-size:1.05rem;border-top:3px solid var(--gold)}
 @media(max-width:850px){header{flex-wrap:wrap;justify-content:center}nav{justify-content:center;gap:15px}.search{width:100%;max-width:300px}.intro{grid-template-columns:1fr}.audio-card{grid-template-columns:1fr;gap:12px}.rating{display:flex;align-items:center;justify-content:center;gap:12px}.rating-text{margin:0}.hero{min-height:380px}}
-@media(max-width:480px){main{padding:30px 4%}.hero{min-height:330px}.subtitle{font-size:.85rem;padding:10px 14px}.audio-card{padding:16px}.section-title{font-size:1.5rem}.section-title:before,.section-title:after{padding:0 5px}}
 @media (max-width: 600px) {
     .hero {
         min-height: 0;
@@ -59,6 +58,8 @@ footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-
         padding: 8px 16px;
     }
 }
+
+
 </style>
 </head>
 <body>
@@ -71,9 +72,6 @@ footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-
 <input class="search" id="search" type="search" placeholder="جست‌وجو در جلسات..." aria-label="جست‌وجو در جلسات">
 </header>
 <section class="hero" id="home">
-<div class="hero-content" style="text-shadow:none">
-<a class="btn" href="#sessions">شنیدن جلسه‌ها</a>
-</div>
 </section>
 <main>
 
@@ -81,9 +79,9 @@ footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-
 <h2 class="section-title">فایل‌های شنیداری</h2>
 <div class="audio-list" id="audioList">
 <!-- برای اتصال فایل واقعی، مقدار src در تگ audio را با نشانی فایل خود جایگزین کنید. -->
-<article class="audio-card" data-title="جلسه اول آغاز شاهنامه و داستان رستم">
-<div class="session"><h3>جلسه اول: آغاز شاهنامه و داستان رستم</h3><small>درآمدی بر متن و جهان حماسی شاهنامه</small></div>
-<audio controls preload="none"><source src="" type="audio/mpeg">مرورگر شما از پخش صوت پشتیبانی نمی‌کند.</audio>
+<article class="audio-card" data-title="جلسه 103">
+<div class="session"><h3>جلسه 103: پادشاهی کیخسرو</h3><small> داستان فرود سیاوخش از بیت ۱ تا ۱۳۶</small></div>
+<audio controls preload="none"><source src="https://uploadkon.ir/uploads/a3c121_26نشست-۱۰۳.mp3" type="audio/mpeg">مرورگر شما از پخش صوت پشتیبانی نمی‌کند.</audio>
 <div class="rating" data-session="1"><div class="stars" aria-label="امتیاز از پنج"><button class="star" data-value="1" aria-label="یک ستاره">★</button><button class="star" data-value="2" aria-label="دو ستاره">★</button><button class="star" data-value="3" aria-label="سه ستاره">★</button><button class="star" data-value="4" aria-label="چهار ستاره">★</button><button class="star" data-value="5" aria-label="پنج ستاره">★</button></div><div class="rating-text">امتیاز شما: ثبت نشده</div></div>
 </article>
 <article class="audio-card" data-title="جلسه دوم رستم و سهراب">
@@ -102,11 +100,10 @@ footer{background:var(--teal);color:#f4d39a;text-align:center;padding:25px;font-
 <div class="rating" data-session="4"><div class="stars"><button class="star" data-value="1" aria-label="یک ستاره">★</button><button class="star" data-value="2" aria-label="دو ستاره">★</button><button class="star" data-value="3" aria-label="سه ستاره">★</button><button class="star" data-value="4" aria-label="چهار ستاره">★</button><button class="star" data-value="5" aria-label="پنج ستاره">★</button></div><div class="rating-text">امتیاز شما: ثبت نشده</div></div>
 </article>
 </div>
-<p class="notice">فایل‌های صوتی نمونه‌اند؛ برای پخش، فایل‌های واقعی را در کد صفحه به هر جلسه متصل کنید. امتیازها در همین مرورگر ذخیره می‌شوند.</p>
-</section>\n<section class="intro">
+</section><section class="intro">
 <div class="panel" id="research"><h3>خواندن شاهنامه، فراتر از روایت</h3><p>در این مجموعه، شاهنامه فردوسی را با تکیه بر متنِ ویرایش دکتر خالقی مطلق و نگاهی پژوهشی می‌خوانیم؛ از جهان اسطوره و حماسه تا زبان، روایت، شخصیت‌ها و لایه‌های فرهنگی این اثر ماندگار.</p></div>
 <div class="panel"><h3>گنجینه‌ای برای شنیدن و اندیشیدن</h3><p>جلسه‌ها را به ترتیب دنبال کنید، بخش‌های دلخواه را دوباره بشنوید و به هر فایل شنیداری امتیاز بدهید. این صفحه برای دوستداران شعر، ادب فارسی و شاهنامه طراحی شده است.</p></div>
-</section>\n
+</section>
 <section class="about" id="about"><h2>درباره شاهنامه‌خوانی</h2><p>شاهنامه تنها روایت پادشاهان و پهلوانان نیست؛ آیینه‌ای از زبان، اندیشه، اسطوره و حافظه فرهنگی ماست. این مجموعه می‌کوشد با خواندن دقیق متن و گفت‌وگویی پژوهش‌محور، راهی برای شنیدن دوباره این اثر بزرگ فراهم کند.</p></section>
 </main>
 <footer>بشنویم، بیاموزیم، به یاد بسپاریم <span style="color:#fff">✦</span></footer>
